@@ -1,0 +1,218 @@
+/* 亮色主题 */
+#wrapper[data-theme="light"] {
+  /* 主题色 */
+  --theme-color: #32a07e;
+
+  /* 头部导航样式 */
+  --head-no-color: #777;
+  --hover-color: #32a07e;
+
+  /* 按键下拉框序号 */
+  --key-bg-color: #a9dd90;
+  --key-border-color: #333;
+
+  /* 基础样式 */
+  --font-color: #333;
+
+  /* 下拉框样式 */
+  --sele-border-color: #b4b4b4;
+
+  /* 关闭按钮 */
+  --close-color: #333;
+
+  /* 按键样式 */
+  --max-btn-bg-color: #32a07e;
+
+  --border-color: #b4b4b4;
+
+  --tips-bg-color: #fff;
+}
+
+/* 暗色主题 */
+#wrapper[data-theme="dark"] {
+  --theme-color: #3e86f4;
+
+  --head-no-color: #dcdcdc;
+  --hover-color: #3e86f4;
+
+  --key-bg-color: #2d5173;
+  --key-border-color: #3e86f4;
+
+  --font-color: #fff;
+
+  --sele-border-color: #b4b4b4;
+  --close-color: #fff;
+
+  --max-btn-bg-color: #3e86f4;
+
+  --border-color: #b4b4b4;
+
+  --tips-bg-color: #32a07e;
+}
+
+/* 全局样式 */
+:root {
+  --el-font-color: #333; /* 文字颜色 */
+  --el-border-color: #b4b4b4; /* 边框颜色 */
+  --el-hover-color: #32a07e; /* hover背景颜色 */
+  --el-bg-color: #fff; /* 背景颜色 */
+
+  --keyboard-theme-color:#FF6A00;/* 键盘主题色 */
+  --g-font-color:#fff;
+  --keyboard-bg-color:#505050;
+  --keyboard-border-color:#8d8d8d;
+  --keyboard-homeBg-color:#0d0d0d;
+  --keyboard-tabsBg-color:#212225;
+}
+
+/* 主页相关 */
+#main {
+  --home-bg-color: #32a07e;
+  --home-color: #333;
+  --home-border-color: #b4b4b4;
+  --home-hover-color: #3e86f4;
+  header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    .min-btn {
+      color: var(--home-color);
+      border-radius: 4px;
+      border: 1px solid var(--home-border-color);
+      width: 54px;
+      height: 36px;
+      line-height: 36px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.1s;
+    }
+
+    .min-btn:hover {
+      color: #fff;
+      background-color: var(--home-hover-color);
+    }
+    .home-sele {
+      width: 180px;
+      .el-select__wrapper {
+        border: 1px solid var(--home-color);
+        .el-select__placeholder {
+          color: var(--home-color);
+        }
+      }
+    }
+  }
+  main {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
+    h1 {
+      font-size: 50px;
+      color: var(--home-color);
+      margin-bottom: 34px;
+    }
+    p {
+      font-size: 32px;
+      color: var(--home-color);
+    }
+    .maxs-btn {
+      width: 322px;
+      height: 96px;
+      line-height: 96px;
+      text-align: center;
+      color: var(--home-color);
+      border-radius: 10px;
+      background-color: var(--home-bg-color);
+      border: 1px solid transparent;
+      transition: all 150ms;
+      box-sizing: border-box;
+      margin: 24px 0;
+      cursor: pointer;
+      box-shadow: 0 8px #999;
+    }
+
+    .maxs-btn:hover {
+      background-color: transparent;
+      border: 1px solid var(--home-border-color);
+      color: var(--home-bg-color);
+    }
+    .maxs-btn:active {
+      box-shadow: 0 2px #666;
+      transform: translateY(4px);
+    }
+  }
+  footer {
+    width: calc(100% - 48px);
+    position: absolute;
+    bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    .inner-box {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      .left-box {
+        div {
+          padding: 9px;
+          text-align: center;
+          border-radius: 10px;
+          border: 3px solid var(--home-bg-color);
+          margin-right: 10px;
+        }
+      }
+      .home-version {
+        font-size: 24px;
+        color: var(--home-color);
+      }
+    }
+    .record {
+      font-size: 18px;
+      color: var(--home-color);
+      margin-top: 20px;
+    }
+  }
+}
+
+/* 公共样式 */
+.max-btn {
+  width: 180px;
+  height: 40px;
+  line-height: 40px;
+  border-radius: 3px;
+  font-size: 18px;
+  box-sizing: border-box;
+  border: 1px solid var(--border-color);
+  color: var(--font-color);
+  transition: all 0.2s;
+  text-align: center;
+  cursor: pointer;
+}
+.max-btn:hover {
+  background-color: var(--max-btn-bg-color);
+  border-color: transparent;
+  font-size: 19px;
+}
+.key-btn {
+  width: 180px;
+  height: 40px;
+  border-radius: 3px;
+  font-size: 18px;
+  box-sizing: border-box;
+  color: var(--g-font-color);
+  background-color: var(--keyboard-bg-color);
+  transition: all 0.2s;
+  text-align: center;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.key-btn:hover {
+  border-color: transparent;
+  font-size: 19px;
+  background-color: var(--keyboard-theme-color);
+}
